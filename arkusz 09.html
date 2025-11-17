@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        #main{
+            height: 800px;
+            width: 1000px;
+            border: 3px solid black;
+            margin-top: 100px;
+        }
+        #mid{
+            margin-top: -20px;
+            display: flex;
+        }
+        #left{
+            background-color: #F0EAE2;
+            width: 500px;
+            height: 670px;
+        }
+        #right{
+            background-color: #F0EAE2;
+            width: 500px;
+            height: 670px;
+        }
+        #nav{
+            background-color: #824555;
+            height: 150px;
+            width: 100%;
+        }
+        h2{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div id="main">
+        <div id="nav"></div>
+            <div id="mid">
+                <div id="left">
+                    <h2>Dla klientow</h2>
+                    <p>Ilu co najmniej pracownikow potrzebujesz</p>
+                    <input>
+                    <button type="submit">Szukaj film</button>
+                </div>
+                <div id="right">
+                    <h2>Dla wykonawcow</h2>
+                    <br>
+                    <select>
+                        <option>Dartowo</option>
+                        <option>somethin</option>
+                    </select>
+                    <br>
+                    <input type="radio" name="cos">
+                    <label>Malowanie</label>
+                    <br>
+                    <input type="radio" name="cos">
+                    <label>Gipsowanie</label>
+                    <br>
+                    <button type="submit">Szukaj klientow</button>
+                </div>
+            </div>  
+    </div>
+</body>
+</html>

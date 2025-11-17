@@ -1,0 +1,38 @@
+body{
+    background-color: lightblue;
+}
+#formularze{
+    margin-top: 100px;
+    margin-left: auto;
+    margin-right: auto;
+    height: 100px;
+    width: 300px;
+    background-color: rgb(19, 78, 187);
+    border: 3px solid black;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 200%;
+    line-height: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight:  bold;
+}
+main{
+    display: flex;
+    gap: 150px;
+    margin-top: 100px;
+    flex-wrap: wrap;
+    margin-left: 75px;
+}
+.divs{
+    font-size: 175%;
+    width: 200px;
+    height: 100px;
+    background-color: cornflowerblue;
+    border: 3px solid black;
+    border-radius: 50px;
+    padding-left: 35px;
+    line-height: 45px;
+    box-shadow: 10px 10px 15px black;
+    text-decoration: none;
+    color: black;
+}
