@@ -35,4 +35,11 @@ main{
     box-shadow: 10px 10px 15px black;
     text-decoration: none;
     color: black;
+    transition: 0.5s;
+}
+.divs:hover{
+    transition: 0.5s;
+    transform: scale(0.95);
+    box-shadow: none;
+    background-color: rgb(28, 103, 231);
 }
